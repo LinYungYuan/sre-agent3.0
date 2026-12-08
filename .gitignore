@@ -1,0 +1,8 @@
+# Internal documents and deployment configuration
+/deploy/
+/docs/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
