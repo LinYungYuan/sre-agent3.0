@@ -1,0 +1,10 @@
+# Mechanical fixture checks; this does not evaluate the live model's reasoning.
+metrics_to_run: [schema_correctness, evidence_correctness]
+thresholds:
+  schema_correctness: 1.0
+  evidence_correctness: 1.0
+custom_metrics:
+  - name: schema_correctness
+    custom_function_file: schema_metric.py
+  - name: evidence_correctness
+    custom_function_file: evidence_metric.py

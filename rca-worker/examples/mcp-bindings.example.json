@@ -1,0 +1,18 @@
+{
+  "gke.diagnose_k8s_workload": {
+    "arguments": {
+      "project_id": "{project_id}",
+      "location": "{location}",
+      "cluster_name": "{cluster_name}",
+      "namespace": "{namespace_name}",
+      "pod_name": "{pod_name}"
+    }
+  },
+  "cloud_run.get_service": {
+    "arguments": {
+      "project_id": "{project_id}",
+      "location": "{location}",
+      "service_name": "{service_name}"
+    }
+  }
+}

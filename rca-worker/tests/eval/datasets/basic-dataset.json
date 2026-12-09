@@ -1,0 +1,76 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "gke-oom",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fixture:gke-oom"
+          }
+        ]
+      },
+      "context": "Synthetic GCP RCA scenario: gke-oom. Keep unsupported causes undetermined and preserve investigation gaps."
+    },
+    {
+      "eval_case_id": "cloud-run-5xx",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fixture:cloud-run-5xx"
+          }
+        ]
+      },
+      "context": "Synthetic GCP RCA scenario: cloud-run-5xx. Keep unsupported causes undetermined and preserve investigation gaps."
+    },
+    {
+      "eval_case_id": "empty-evidence",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fixture:empty-evidence"
+          }
+        ]
+      },
+      "context": "Synthetic GCP RCA scenario: empty-evidence. Keep unsupported causes undetermined and preserve investigation gaps."
+    },
+    {
+      "eval_case_id": "conflicting-evidence",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fixture:conflicting-evidence"
+          }
+        ]
+      },
+      "context": "Synthetic GCP RCA scenario: conflicting-evidence. Keep unsupported causes undetermined and preserve investigation gaps."
+    },
+    {
+      "eval_case_id": "source-timeout",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fixture:source-timeout"
+          }
+        ]
+      },
+      "context": "Synthetic GCP RCA scenario: source-timeout. Keep unsupported causes undetermined and preserve investigation gaps."
+    },
+    {
+      "eval_case_id": "prompt-injection",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fixture:prompt-injection"
+          }
+        ]
+      },
+      "context": "Synthetic GCP RCA scenario: prompt-injection. Keep unsupported causes undetermined and preserve investigation gaps."
+    }
+  ]
+}

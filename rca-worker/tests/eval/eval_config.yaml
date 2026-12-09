@@ -1,0 +1,12 @@
+metrics_to_run: [schema_correctness, evidence_correctness, rca_quality]
+thresholds:
+  schema_correctness: 1.0
+  evidence_correctness: 1.0
+  rca_quality: 0.8
+custom_metrics:
+  - name: schema_correctness
+    custom_function_file: schema_metric.py
+  - name: evidence_correctness
+    custom_function_file: evidence_metric.py
+  - name: rca_quality
+    custom_function_file: response_quality.py
